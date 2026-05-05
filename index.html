@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Carth Chrysler Campomanes | Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background: #111;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #aaa;
+    transition: 0.2s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #4ade80;
+}
+
+nav a:active {
+    transform: scale(0.9);
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 10px 0 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: 1px solid #4ade80;
+    border-radius: 20px;
+    color: #4ade80;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #4ade80;
+    color: #000;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+#about {
+    padding: 60px 20px;
+    text-align: center;
+    background: #181818;
+}
+
+#about p {
+    max-width: 600px;
+    margin: auto;
+    color: #bbb;
+}
+
+#portfolio {
+    padding: 60px 20px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card:active {
+    transform: scale(0.97);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.card a {
+    color: #4ade80;
+    text-decoration: none;
+}
+
+#contact {
+    padding: 60px 20px;
+    background: #181818;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <img src="images/tr.jpg">
+    <h1>Hello, I'm Carth Chrysler Campomanes</h1>
+    <p>A boy who likes computer but can't understand codes :(</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am just a simple boy who loves playing games, enjoying sports, and exploring different hobbies.
+        I like staying active and having fun while learning new things along the way.
+    </p>
+</section>
+
+<section id="portfolio">
+    <h2 style="text-align:center; margin-bottom:30px;">MY PORTFOLIO</h2>
+
+    <div class="portfolio-grid">
+
+        <div class="card">
+            <img src="images/Act1.jpg">
+            <h3>Activity 1</h3>
+            <a href="activities/activity1.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act2.jpg">
+            <h3>Activity 2</h3>
+            <a href="activities/activity2.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act3.jpg">
+            <h3>Activity 3</h3>
+            <a href="activities/activity3.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act4.jpg">
+            <h3>Activity 4</h3>
+            <a href="activities/activity4v2.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act5.jpg">
+            <h3>Activity 5</h3>
+            <a href="activities/activity5.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="">
+            <h3>Activity 6</h3>
+            <a href="Activity3.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act7.jpg">
+            <h3>Activity 7</h3>
+            <a href="activities/activity7.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act8.jpg">
+            <h3>Activity 8</h3>
+            <a href="activities/activity8.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act9.jpg">
+            <h3>Activity 9</h3>
+            <a href="activities/activity9.html" target="_blank">View</a>
+        </div>
+
+        <div class="card">
+            <img src="images/Act10.jpg">
+            <h3>Activity 10</h3>
+            <a href="activities/activity10.html" target="_blank">View</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 style="text-align:center; margin-bottom:20px;">Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button class="btn">Send</button>
+    </form>
+</section>
+
+</body>
+</html>
