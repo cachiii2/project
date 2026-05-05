@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css">
+
 <title>Carth Chrysler Campomanes | Portfolio</title>
 
 <style>
@@ -16,7 +16,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #111;
+    background: linear-gradient(135deg, #0f172a, #020617);
     color: #fff;
 }
 
@@ -25,16 +25,17 @@ nav {
     justify-content: center;
     gap: 40px;
     padding: 20px;
-    background: #111;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
     position: sticky;
     top: 0;
+    z-index: 1000;
 }
 
 nav a {
     text-decoration: none;
     color: #aaa;
     transition: 0.2s ease;
-    display: inline-block;
 }
 
 nav a:hover {
@@ -47,58 +48,42 @@ nav a:active {
 
 .hero {
     text-align: center;
-    padding: 100px 20px;
+    padding: 120px 20px;
 }
 
 .hero img {
     width: 150px;
     border-radius: 50%;
+    border: 3px solid #4ade80;
     margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: 40px;
+    font-size: 42px;
 }
 
 .hero p {
     color: #aaa;
-    margin: 10px 0 20px;
+    margin-top: 10px;
 }
 
-.btn {
-    padding: 10px 20px;
-    border: 1px solid #4ade80;
-    border-radius: 20px;
-    color: #4ade80;
-    text-decoration: none;
-    display: inline-block;
-    transition: 0.2s ease;
-    cursor: pointer;
-}
-
-.btn:hover {
-    background: #4ade80;
-    color: #000;
-}
-
-.btn:active {
-    transform: scale(0.95);
-}
-
-#about {
-    padding: 60px 20px;
+#about,
+#portfolio,
+#contact {
+    padding: 70px 20px;
+    background: rgba(255,255,255,0.03);
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
     text-align: center;
-    background: #181818;
 }
 
 #about p {
+    text-align: center;
     max-width: 600px;
     margin: auto;
     color: #bbb;
-}
-
-#portfolio {
-    padding: 60px 20px;
+    line-height: 1.6;
 }
 
 .portfolio-grid {
@@ -108,16 +93,16 @@ nav a:active {
 }
 
 .card {
-    background: #222;
-    padding: 15px;
-    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
     text-align: center;
-    transition: 0.2s ease;
-    cursor: pointer;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
 }
 
 .card:active {
@@ -128,21 +113,26 @@ nav a:active {
     width: 100%;
     height: 200px;
     object-fit: cover;
-    border-radius: 10px;
 }
 
 .card h3 {
-    margin: 10px 0;
+    margin: 10px;
 }
 
 .card a {
+    display: inline-block;
+    margin: 10px;
+    padding: 8px 15px;
+    border: 1px solid #4ade80;
+    border-radius: 20px;
     color: #4ade80;
     text-decoration: none;
+    transition: 0.3s;
 }
 
-#contact {
-    padding: 60px 20px;
-    background: #181818;
+.card a:hover {
+    background: #4ade80;
+    color: black;
 }
 
 form {
@@ -154,18 +144,50 @@ form {
 
 input, textarea {
     margin-bottom: 10px;
-    padding: 10px;
+    padding: 12px;
     border: none;
     border-radius: 5px;
+    background: #1f2937;
+    color: white;
 }
+
+.btn {
+    padding: 10px 20px;
+    border: 1px solid #4ade80;
+    border-radius: 20px;
+    color: #4ade80;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    background: #4ade80;
+    color: black;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.map {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
 
 @media (max-width: 768px) {
     .portfolio-grid {
         grid-template-columns: 1fr;
     }
+
+    .hero h1 {
+        font-size: 28px;
+    }
 }
 
 </style>
+
 </head>
 
 <body>
@@ -179,14 +201,14 @@ input, textarea {
 <section class="hero">
     <img src="images/tr.jpg">
     <h1>Hello, I'm Carth Chrysler Campomanes</h1>
-    <p>A boy who likes computer but can't understand codes :(</p>
+    <p>A boy who loves coding but can't understand codes :(</p>
 </section>
 
 <section id="about">
-    <h2>About Me</h2>
+    <h2>About Me</h2><br>
     <p>
         I am just a simple boy who loves playing games, enjoying sports, and exploring different hobbies.
-        I like staying active and having fun while learning new things along the way.
+        I like staying active and having fun while learning new things along the way especially coding but I need more practice.
     </p>
 </section>
 
@@ -198,60 +220,72 @@ input, textarea {
         <div class="card">
             <img src="images/Act1.jpg">
             <h3>Activity 1</h3>
+            <h5>My first activity in html.</h5><br>
             <a href="activities/activity1.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act2.jpg">
             <h3>Activity 2</h3>
+            <h5>
+            My second activity in html.
+            </h5><br>
             <a href="activities/activity2.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act3.jpg">
             <h3>Activity 3</h3>
+            <h5>My third activity in html.</h5><br>
             <a href="activities/activity3.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act4.jpg">
             <h3>Activity 4</h3>
+            <h5>My fourth activity in html.</h5><br>
             <a href="activities/activity4v2.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act5.jpg">
             <h3>Activity 5</h3>
+            <h5>My fifth activity in html.</h5><br>
             <a href="activities/activity5.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="">
             <h3>Activity 6</h3>
+            <h5>My sixth activity in html.</h5><br>
             <a href="Activity3.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act7.jpg">
             <h3>Activity 7</h3>
+            <h5>My seventh activity in html.</h5><br>
             <a href="activities/activity7.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act8.jpg">
             <h3>Activity 8</h3>
+            <h5>My eighth activity in html.</h5><br>
             <a href="activities/activity8.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act9.jpg">
             <h3>Activity 9</h3>
+            <h5>My ninth activity in html.</h5><br>
             <a href="activities/activity9.html" target="_blank">View</a>
         </div>
 
         <div class="card">
             <img src="images/Act10.jpg">
             <h3>Activity 10</h3>
+            <h5>My tenth activity in html.</h5><br>
             <a href="activities/activity10.html" target="_blank">View</a>
         </div>
 
@@ -259,14 +293,27 @@ input, textarea {
 </section>
 
 <section id="contact">
-    <h2 style="text-align:center; margin-bottom:20px;">Contact</h2>
+    <h2 style="text-align:center; margin-bottom:20px;">Contact Me</h2>
 
     <form>
         <input type="text" placeholder="Name">
         <input type="email" placeholder="Email">
         <textarea placeholder="Message"></textarea>
         <button class="btn">Send</button>
-    </form>
+    </form><br><br>
+
+    <h2 style="text-align:center; margin-bottom:20px;">You can also find me here!</h2>
+    
+    <div class="map">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!3m2!1sen!2sph!4v1778003620961!5m2!1sen!2sph!6m8!1m7!1sZNvkbl1Xw2xftidIApAw1w!2m2!1d10.23743898726383!2d123.8387342196835!3f332.0470093860572!4f-30.91808933629875!5f0.7820865974627469"
+            width="100%" 
+            height="350" 
+            style="border:0; border-radius:10px; margin-top:20px;" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
 </section>
 
 </body>
